@@ -30,7 +30,6 @@ On s'est également mis d'accord sur notre gestion des branches git (Cf. Wifi du
 > réalisation du MCD avec looping (en collaboration avec Léo) /
 > réalisation du diagramme de classes avec PlantUML (en collaboration avec Léo)
 * remarques remontées
-> souhaite utiliser MariaDB et non SqlLite comme défini initialement /
 > looping peut générer le code SQL depuis le MCD produit
 * tâches à réaliser
 > finaliser MCD et diagramme de classe /
