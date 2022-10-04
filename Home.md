@@ -1,6 +1,6 @@
-Welcome to the cmdb wiki!
+# Welcome to the cmdb wiki!
 
-**Groupe 2** 
+## Groupe 2
 
 Pipeau Romain
 
@@ -12,7 +12,8 @@ Longuebray Jérôme
 
 Bendref Léo
 
+### Contexte
 
-Projet réalisé dans le cadre de la major "conception".
+**Projet réalisé dans le cadre de la major "conception".**
 
-4ème année école ESIEA
+**4ème année école ESIEA**
