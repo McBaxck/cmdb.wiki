@@ -10,9 +10,8 @@
 
 ### Contexte
 
-**Projet réalisé dans le cadre de la major "conception".**
-
-**4ème année école ESIEA**
+> Projet réalisé dans le cadre de la major "conception".
+> **4ème année école ESIEA**
 
 ### Techno du projet
 
