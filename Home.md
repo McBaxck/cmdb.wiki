@@ -2,15 +2,11 @@
 
 ## Groupe 2
 
-Pipeau Romain
-
-Haissoubi Adam
-
-Bousquet Paul-edouard
-
-Longuebray Jérôme
-
-Bendref Léo
+- Pipeau Romain
+- Haissoubi Adam
+- Bousquet Paul-edouard
+- Longuebray Jérôme
+- Bendref Léo
 
 ### Contexte
 
