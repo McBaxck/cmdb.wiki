@@ -20,3 +20,4 @@
 - API Rest -> Flask
 - Modélisation UML -> PlantUML
 - Modélisation bdd -> looping
+- Tests unitaires -> PyTest
