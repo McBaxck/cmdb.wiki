@@ -1,6 +1,7 @@
 # 03/10/2022
 
 > Cette première réunion a pour but d'uniformiser la vision de l'équipe sur le projet à accomplir.
+* En clôture de ce point, nous avons défini les issues à rédiger et le Kanban associé. (Cf. onglet issues et project sur github)
 
 # **Base de données**
 * Model conceptuel de données (sécurité ?)
