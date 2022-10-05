@@ -44,10 +44,15 @@
 
 # **Jérôme**
 * tâches réalisées
-> m
+> rédaction des issues et mise en œuvre du Kanban
+> réalisation des comptes rendus de réunions -> dispo dans le wiki
+> développement de classes
 * remarques remontées 
-> b
+> code review effectuée avec Adam sur le développement des classes
 * tâches à réaliser
-> p
+> finir développement des classes
+> rédaction du dossier de synthèse du projet
+> gestion des issues / Kanban et du github de manière générale
+> implémenter les commentaires dans le code
 
 Remarque : nous n'avons pas assigné code contracts pour le moment car il est en dernier dans les priorités. Nous envisageons que les premiers libres basculent sur ce sujet.
