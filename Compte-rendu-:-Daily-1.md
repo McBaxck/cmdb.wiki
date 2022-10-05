@@ -52,7 +52,8 @@ On s'est également mis d'accord sur notre gestion des branches git (Cf. Wifi du
 > développement SQL pour la bdd en fonction du MCD produit /
 > rédaction du wiki : page gestion des branches + page spécifications
 * remarques remontées 
-> difficulté à clone le repo = résolution en ne passant pas par le réseau de l'école
-* tâches à réaliser
+> difficulté à clone le repo = résolution en ne passant pas par le réseau de l'école / 
+> code review effectuée
+* tâches à réaliser avec Adam sur les routes développés
 > rédaction des issues, mise en place du kanban /
 > développement des classes
