@@ -53,7 +53,7 @@ On s'est également mis d'accord sur notre gestion des branches git (Cf. Wifi du
 > rédaction du wiki : page gestion des branches + page spécifications
 * remarques remontées 
 > difficulté à clone le repo = résolution en ne passant pas par le réseau de l'école / 
-> code review effectuée
-* tâches à réaliser avec Adam sur les routes développés
+> code review effectuée avec Adam sur les routes développés
+* tâches à réaliser
 > rédaction des issues, mise en place du kanban /
 > développement des classes
