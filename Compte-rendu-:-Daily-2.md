@@ -6,8 +6,9 @@
 * remarques remontées 
 > RAS
 * tâches à réaliser
-> s'assurer la connexion entre la bdd et le server, s'assurer du fonctionnement des routes
+> s'assurer la connexion entre la bdd et le server / flask, s'assurer du fonctionnement des routes
 > réalisation de la documentation de l'API Rest
+> corrections de bug
 
 # **Romain**
 * tâches réalisées
@@ -28,8 +29,8 @@
 > mots clés de SqlLite et ceux de Python qui étaient en conflit avec noms des variables dans la bdd
 > content de la progression du projet et motivation du groupe
 * tâches à réaliser
-> code review des classes
-> 
+> code review des classes et corrections de bug
+> développement de classes
 
 # **Léo**
 * tâches réalisées
