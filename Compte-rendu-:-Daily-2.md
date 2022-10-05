@@ -49,3 +49,5 @@
 > b
 * tâches à réaliser
 > p
+
+Remarque : nous n'avons pas assigné code contracts pour le moment car il est en dernier dans les priorités. Nous envisageons que les premiers libres basculent sur ce sujet.
